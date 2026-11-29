@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 384" width="780" role="img" aria-label="Americano progress by level">
+<title>Americano progress by level</title>
+<style>.T{fill:#1f2328;font:600 15px ui-monospace,SFMono-Regular,Menlo,monospace}.S{fill:#59636e;font:13px ui-monospace,SFMono-Regular,Menlo,monospace}@media (prefers-color-scheme:dark){.T{fill:#ffffff}.S{fill:#9198a1}}</style>
+<defs><linearGradient id="G" gradientUnits="userSpaceOnUse" x1="190" y1="0" x2="610" y2="0"><stop offset="0" stop-color="#2f81f7"/><stop offset="0.38" stop-color="#8957e5"/><stop offset="0.7" stop-color="#db61a2"/><stop offset="1" stop-color="#f0883e"/></linearGradient></defs>
+<text class="T" x="0" y="41">overall</text>
+<rect x="190" y="26" width="420" height="20" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<clipPath id="C0"><rect x="190" y="26" width="420" height="20" rx="10"/></clipPath>
+<g clip-path="url(#C0)"><rect x="190" y="26" width="0" height="20" fill="url(#G)"><animate attributeName="width" from="0" to="71" dur="1.2s" begin="0s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></rect></g>
+<text class="T" x="630" y="41">17%</text>
+<text class="S" x="684" y="41"></text>
+<text class="T" x="0" y="93">ground</text>
+<rect x="190" y="78" width="420" height="20" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<clipPath id="C1"><rect x="190" y="78" width="420" height="20" rx="10"/></clipPath>
+<g clip-path="url(#C1)"><rect x="190" y="78" width="0" height="20" fill="url(#G)"><animate attributeName="width" from="0" to="420" dur="1.2s" begin="0s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></rect></g>
+<text class="T" x="630" y="93">100%</text>
+<text class="S" x="684" y="93">done</text>
+<text class="T" x="0" y="145">engine</text>
+<rect x="190" y="130" width="420" height="20" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<clipPath id="C2"><rect x="190" y="130" width="420" height="20" rx="10"/></clipPath>
+<g clip-path="url(#C2)"><rect x="100" y="130" width="90" height="20" fill="url(#G)" opacity="0.5"><animate attributeName="x" from="100" to="610" dur="1.8s" repeatCount="indefinite"/></rect></g>
+<text class="T" x="630" y="145">0%</text>
+<text class="S" x="684" y="145">active</text>
+<text class="T" x="0" y="197">graphics</text>
+<rect x="190" y="182" width="420" height="20" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<clipPath id="C3"><rect x="190" y="182" width="420" height="20" rx="10"/></clipPath>
+<g clip-path="url(#C3)"></g>
+<text class="T" x="630" y="197">0%</text>
+<text class="S" x="684" y="197">queued</text>
+<text class="T" x="0" y="249">audio</text>
+<rect x="190" y="234" width="420" height="20" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<clipPath id="C4"><rect x="190" y="234" width="420" height="20" rx="10"/></clipPath>
+<g clip-path="url(#C4)"></g>
+<text class="T" x="630" y="249">0%</text>
+<text class="S" x="684" y="249">queued</text>
+<text class="T" x="0" y="301">input</text>
+<rect x="190" y="286" width="420" height="20" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<clipPath id="C5"><rect x="190" y="286" width="420" height="20" rx="10"/></clipPath>
+<g clip-path="url(#C5)"></g>
+<text class="T" x="630" y="301">0%</text>
+<text class="S" x="684" y="301">queued</text>
+<text class="T" x="0" y="353">first boot</text>
+<rect x="190" y="338" width="420" height="20" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<clipPath id="C6"><rect x="190" y="338" width="420" height="20" rx="10"/></clipPath>
+<g clip-path="url(#C6)"></g>
+<text class="T" x="630" y="353">0%</text>
+<text class="S" x="684" y="353">queued</text>
+</svg>
